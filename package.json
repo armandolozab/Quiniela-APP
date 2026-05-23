@@ -1,0 +1,24 @@
+{
+  "name": "quiniela-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:1": "vite build --mode production",
+    "build:2": "vite build --mode quiniela2",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^11.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^8.0.9",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}

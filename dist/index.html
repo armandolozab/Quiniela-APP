@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiniela Haro 2026</title>
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="apple-touch-icon" href="/mascot.png" />
+    <!-- Force SW cleanup: unregister old service workers and clear stale caches -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        // Unregister ALL service workers unconditionally
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for (var reg of registrations) {
+            reg.unregister().then(function(success) {
+              if (success) {
+                console.log('Service Worker unregistered successfully');
+              }
+            });
+          }
+        });
+      }
+      // Delete ALL caches unconditionally to force fresh load
+      if ('caches' in window) {
+        caches.keys().then(function(names) {
+          for (var name of names) {
+            caches.delete(name);
+          }
+        });
+      }
+    </script>
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-BdxaSfoO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CNvqSoem.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
